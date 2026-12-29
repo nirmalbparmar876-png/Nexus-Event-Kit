@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project Nexus • GDG on Campus RCPIT</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/show/stage.css"><link rel="stylesheet" href="/show/panels.css"></head><body><div id="nexus">
+<canvas id="sky" aria-hidden="true"></canvas>
+<main id="stage" data-phase="ready">
+  <header>
+    <div class="brand"><img src="/favicon.svg" alt=""><span>GDG on Campus</span><i></i><span>RCPIT</span></div>
+    <nav aria-label="Show settings">
+      <button data-action="team" aria-label="Team" title="Edit team"><i data-i="users"></i><span>Team</span></button>
+      <button data-action="audience" title="Audience QR code" aria-label="Audience"><i data-i="qr"></i><span>Audience</span></button>
+      <em></em>
+      <button data-action="sound" class="icon" aria-label="Turn sound off" title="Mute (M)"><i data-i="sound"></i></button>
+      <button data-action="full" class="icon" aria-label="Enter fullscreen" title="Fullscreen (F)"><i data-i="full"></i></button>
+    </nav>
+  </header>
+  <section class="poster">
+    <div class="project">Project</div>
+    <h1><svg viewBox="0 0 560 82" aria-labelledby="title"><title id="title">NEXUS</title>
+    <path fill="currentColor" d="M1 80V2h17l62 56V2h17v78H80L18 24v56zM124 2h86v14h-86zM124 34h79v14h-62v18h69v14h-86zM230 2h23l31 29 30-29h22l-41 39 42 39h-24l-30-29-31 29h-23l42-39zM354 2h18v44q0 20 22 20h14q22 0 22-20V2h18v45q0 34-39 34h-16q-39 0-39-34zM555 2v14h-58q-11 0-11 9t11 9h35q27 0 27 23t-27 23h-61V66h60q11 0 11-9t-11-9h-35q-27 0-27-23t27-23z"/></svg></h1>
+    <p>Team Reveal <b>•</b> 2026–27</p>
+    <div class="choices">
+      <button class="primary" data-action="play"><i data-i="play"></i>Start reveal</button>
+      <button class="glass gestureBtn" data-action="gesture"><i data-i="hand"></i><span>Enable gestures</span></button>
+    </div>
+  </section>
+  <div id="opening" class="cinema"><div class="project">GDG on Campus</div><h2>RCPIT</h2></div>
+  <div id="focus" aria-live="polite"></div>
+  <div id="finale"><div class="project">GDG on Campus RCPIT</div><h2>Meet the team</h2><div id="group"></div><button class="glass" data-action="reset"><i data-i="replay"></i>Back to start</button></div>
+  <button id="pin" class="hide" data-action="audience" title="Audience QR code"></button>
+  <footer>
+    <div id="signal"><i></i><span>Stage ready</span></div>
+    <div id="playbar" class="glass">
+      <button data-action="reset" class="icon" title="Back to start (R)" aria-label="Back to start"><i data-i="replay"></i></button>
+      <button data-action="prev" class="icon" title="Previous (Left)" aria-label="Previous"><i data-i="prev"></i></button>
+      <button data-action="play" class="icon" aria-label="Pause" title="Pause (Space)"><i data-i="pause"></i></button>
+      <button data-action="next" class="icon" aria-label="Next" title="Next (Right)"><i data-i="next"></i></button>
+      <div id="steps"></div>
+      <button data-action="burst" class="icon" aria-label="Color burst" title="Color burst (B)"><i data-i="burst"></i></button>
+      <button class="icon gestureBtn" data-action="gesture" aria-label="Gestures" title="Gestures (G)"><i data-i="hand"></i></button>
+    </div>
+    <button data-action="keys" class="keys" title="Show controls (?)"><i data-i="keys"></i>Controls</button>
+  </footer>
+  <aside id="cam" hidden><video muted autoplay playsinline></video><canvas width="180" height="135"></canvas><span id="gestureState">Waiting for hand</span><button data-action="stopCam" class="icon" aria-label="Stop camera"><i data-i="x"></i></button></aside>
+</main>
+<main id="phone" hidden></main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialogTop"><h2 id="dialogTitle"></h2><button class="icon" data-action="close" aria-label="Close"><i data-i="x"></i></button></div><div id="panel"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<audio id="music" src="/show/nexus.mp3" preload="none" loop></audio>
+</div><script type="module" src="/show/main.js"></script></body></html>

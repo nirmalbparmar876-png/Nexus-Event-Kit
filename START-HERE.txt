@@ -1,0 +1,94 @@
+PROJECT NEXUS
+GDG on Campus RCPIT  /  Team Reveal 2026–27
+
+Run on your presentation laptop
+
+1. Extract the entire ZIP. You need Node.js 20 or newer installed once.
+   Get the LTS installer from https://nodejs.org/ if needed.
+   This kit has no npm install step. It includes fonts, hand models, sample
+   portraits, the music and the local audience server.
+
+2. Windows users can double-click Start-Nexus.bat.
+   On macOS, use Start-Nexus.command or open Terminal in this folder.
+   On any system with Node installed, run the following command here.
+
+   node server.cjs
+
+3. The stage opens in your browser. If needed, open http://127.0.0.1:4178/
+   on the laptop in Chrome or Edge. Leave the terminal window open.
+   Use the loopback address on the laptop so the camera can work.
+
+4. Choose Team. The four example names and AI portraits are fictional.
+   Choose New lineup to start fresh. Add a name and role, then click the
+   portrait for a JPG, PNG, AVIF or WebP photo. Use Member to add more people.
+   Use the chevrons to reorder, then Save team. A missing photo shows initials.
+
+   The lineup stays in that browser on that site. Use Export for a JSON backup
+   and Import to move the lineup between the private website and this kit.
+   Treat that backup as private because it contains the photos. Keep personal
+   files and backups outside the www folder. Only www is served over Wi-Fi.
+
+5. Click Start reveal or press Space. The sample show lasts 48 seconds.
+   Each extra member adds eight seconds. The original instrumental loops.
+   The finale stays on screen. Larger lineups cycle through group photos.
+   Move the mouse or tap the stage to bring the controls back.
+
+Run a live audience room
+
+Connect the laptop and phones to the same trusted Wi-Fi or laptop hotspot.
+Choose Audience on the laptop and scan the QR code from one phone first.
+Choose Pin QR on stage to keep it visible. Each tap on the phone sends
+a color pulse to the laptop. No sign-in, app install or internet is needed.
+If a laptop has multiple network addresses, select the Wi-Fi address
+in the Audience panel. Some campus networks isolate devices. Use a trusted
+hotspot that allows devices to talk to the laptop if the phone cannot connect.
+If a firewall prompt appears, allow Node on your trusted private network only.
+
+The laptop serves this kit over local HTTP on TCP port 4178. Only the laptop
+can create a room and update the show. The audience receives the current
+scene and color counts. Camera frames and custom portraits stay on the host.
+End the room from Audience, then press Ctrl+C in the terminal to stop the
+server. A room expires after four hours. Reloading the stage starts a new
+session, so display a fresh QR code if you reload.
+
+Run with gestures
+
+Choose Enable gestures, then Start camera. Allow camera access. Face the
+camera with one well-lit hand. Hold a gesture for about half a second.
+Keep the palm steady to start. Swipe toward your left for the next scene
+and right for the previous one. Close your fist for a particle explosion.
+To control the pace yourself, turn off Auto-advance under Controls before
+you start. Keep your laptop camera pointed at you, not the audience.
+The camera preview hides while presenting. Press G to turn tracking off.
+
+Keyboard backup
+
+Space           Start, pause or resume
+Left / Right    Previous / next
+B               Color burst
+F               Fullscreen
+G               Hand controls or stop camera
+M               Mute or unmute
+T               Edit team
+A               Audience
+R               Return to opening screen
+?               Controls
+
+Rehearse with the actual projector, room lighting, speakers and at least
+one phone. The show includes moving colored lights. Use reduced motion in
+your operating system to limit background movement.
+
+Third-party acknowledgements are in www/show/vendor/NOTICE.txt.
+
+If automatic Wi-Fi detection fails
+
+Find your laptop's IPv4 address in its Wi-Fi settings. Replace the example
+address below with that address, then start the host from this folder.
+Use Windows PowerShell or macOS Terminal as appropriate.
+
+Windows PowerShell
+$env:NEXUS_IP="192.168.1.50"
+node server.cjs
+
+macOS Terminal
+NEXUS_IP=192.168.1.50 node server.cjs

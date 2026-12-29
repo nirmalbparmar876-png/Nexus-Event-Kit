@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[user]
+	name = nirmalbparmar876-png
+	email = nirmalbparmar876-png@users.noreply.github.com
+[remote "origin"]
+	url = https://github.com/nirmalbparmar876-png/Nexus-Event-Kit.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
